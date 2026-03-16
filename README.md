@@ -1,5 +1,5 @@
 # tmautils-dns
-DNS utilities for Internet measurement research. Part of the [tmautils](https://github.com/TODO) package family.
+DNS utilities for Internet measurement research. Part of the [tmautils](https://github.com/sulyabtv/tmautils) package family.
 
 Installation:
 ```bash
